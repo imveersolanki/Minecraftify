@@ -1,4 +1,4 @@
-import { OreButton, OreMenuButton, OreMenuGroup, OreSeamlessButton } from "ore-ui-react";
+import { OreButton } from "ore-ui-react";
 
 type ToolbarProps = {
   viewMode: string;
@@ -16,7 +16,6 @@ export function Toolbar({ viewMode, onViewModeChange, onAction }: ToolbarProps) 
           <option value="3D-1">3D Layers</option>
         </select>
       </label>
-
       <OreButton color="general" size="md" onClick={() => onAction("save")}>
         Save Project
       </OreButton>
@@ -26,21 +25,6 @@ export function Toolbar({ viewMode, onViewModeChange, onAction }: ToolbarProps) 
       <OreButton color="colored" size="md" onClick={() => onAction("generate")}>
         Generate Blueprint
       </OreButton>
-      <OreSeamlessButton theme="dark" size="md" onClick={() => onAction("openTheme")}>
-        Theme
-      </OreSeamlessButton>
-
-      <details className="ore-more-menu">
-        <summary aria-label="More actions">More</summary>
-        <OreMenuGroup>
-          <OreMenuButton size="md" onClick={() => onAction("save")}>Save project</OreMenuButton>
-          <OreMenuButton size="md" onClick={() => onAction("load")}>Load project</OreMenuButton>
-          <OreMenuButton size="md" onClick={() => onAction("openTheme")}>Theme settings</OreMenuButton>
-          <OreMenuButton size="md" onClick={() => document.getElementById("settings")?.scrollIntoView({ behavior: "smooth" })}>
-            Image settings
-          </OreMenuButton>
-        </OreMenuGroup>
-      </details>
     </div>
   );
 }
