@@ -5,7 +5,7 @@ export function Brand() {
     <a className="react-brand" href="/" aria-label="Minecraftify home">
       <img
         className="react-brand-title"
-        src="/minecraft-title.webp"
+        src="/minecraft_title.webp"
         alt="Minecraftify — by Dhairya and Veer"
       />
     </a>
