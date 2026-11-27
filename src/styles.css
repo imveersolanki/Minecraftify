@@ -206,3 +206,22 @@ body { background:#21170f url("/overworld-background.webp") center center / cove
   #legacy-root .workspace { grid-template-columns:minmax(0,1fr); }
   #legacy-root .panel.left, #legacy-root .panel.right { position:static; max-height:none; }
 }
+
+
+/* Ensure the texture remains visible even when the legacy theme applies inline colours. */
+html, body, #root, .minecraftify-app, #legacy-root, #legacy-root .shell, #legacy-root .workspace {
+  background-color: transparent !important;
+}
+body {
+  background-image: url("/overworld-background.webp") !important;
+  background-position: center center !important;
+  background-size: cover !important;
+  background-attachment: fixed !important;
+  background-repeat: repeat !important;
+}
+.react-topbar { background:rgba(30,30,30,.94); }
+#legacy-root .panel { background:rgba(41,41,41,.93); }
+#legacy-root .panel.center { background:rgba(41,41,41,.88); }
+.ore-slider-host { width:100%; min-height:24px; padding:4px 0; }
+.ore-slider-host .ore-slider { width:100%; }
+.ore-slider-host .ore-slider--md { --ore-px:2px; }
