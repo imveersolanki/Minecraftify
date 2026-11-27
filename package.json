@@ -3,12 +3,13 @@
   "private": true,
   "version": "1.0.0",
   "type": "module",
+  "workspaces": ["packages/*"],
   "engines": {
     "node": ">=20"
   },
   "scripts": {
     "dev": "vite",
-    "build": "tsc -b && vite build",
+    "build": "npm run build --workspace=ore-ui-react && tsc -b && vite build",
     "preview": "vite preview",
     "typecheck": "tsc -b --pretty"
   },
