@@ -3,11 +3,11 @@ import React from "react";
 export function Brand() {
   return (
     <a className="react-brand" href="/" aria-label="Minecraftify home">
-      <span className="react-brandmark" aria-hidden="true" />
-      <span className="react-brand-copy">
-        <strong>Minecraftify</strong>
-        <small>IMAGE TO BLOCK-BY-BLOCK BLUEPRINT</small>
-      </span>
+      <img
+        className="react-brand-title"
+        src="/minecraft-title.webp"
+        alt="Minecraftify — by Dhairya and Veer"
+      />
     </a>
   );
 }
