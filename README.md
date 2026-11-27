@@ -1,9 +1,5 @@
 # MINECRAFTIFY
 
-<p align="center">
-  <img src="public/minecraft-title.webp" alt="Minecraftify — by Dhairya and Veer" width="100%" />
-</p>
-
 **Image in. Minecraft blueprint out.**
 
 Minecraftify turns an image into a block-by-block Minecraft blueprint. Upload artwork, tune the conversion, inspect the result in 2D or layered 3D, and use the material list and build instructions to recreate it in-game.
@@ -138,6 +134,7 @@ minecraftify/
 ├── tsconfig.app.json
 ├── vite.config.ts
 ├── vercel.json
+├── LICENSE
 └── README.md
 ```
 
@@ -188,7 +185,7 @@ Issues and contributions are welcome.
 
 ## 📜 License
 
-No project-level license file is currently included. Add a `LICENSE` file before redistributing the project or accepting external contributions.
+Minecraftify is released under the [MIT License](LICENSE).
 
 The included Minecraft font assets and third-party libraries remain subject to their respective licenses and terms. Minecraftify is an independent project and is not affiliated with Mojang or Microsoft.
 
