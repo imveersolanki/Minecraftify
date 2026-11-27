@@ -1,4 +1,4 @@
-# MINECRAFTIFY
+<img width="1010" height="155" alt="minecraft_title" src="https://github.com/user-attachments/assets/0619c8e5-c41d-404d-a7f9-2c0b69a0c866" />
 
 **Image in. Minecraft blueprint out.**
 
