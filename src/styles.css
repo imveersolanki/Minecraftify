@@ -186,3 +186,23 @@ button, input, select { font: inherit; }
   .react-toolbar > button { flex:1; }
   .react-brand { min-width:0; }
 }
+
+
+/* Minecraftify visual refinements */
+.react-brand-title { display:block; max-width:290px; max-height:42px; object-fit:contain; }
+.react-brand-fallback { display:none; color:#fff; font:18px "Minecraft Sixteen","Minecraft Ten",monospace; white-space:nowrap; }
+.react-brand-fallback.is-visible { display:inline-flex; align-items:baseline; gap:9px; }
+.react-brand-fallback small { color:#c9c9c9; font:10px "Minecraft Seven",monospace; }
+body { background:#21170f url("/overworld-background.webp") center center / cover fixed no-repeat; }
+.minecraftify-app, #legacy-root .shell { background:transparent; }
+#legacy-root .workspace { grid-template-columns:minmax(350px,380px) minmax(0,1fr) minmax(260px,300px); }
+#legacy-root .panel.left { padding:18px; }
+#legacy-root .panel.right { padding:16px; }
+@media (max-width:1100px) {
+  #legacy-root .workspace { grid-template-columns:minmax(300px,340px) minmax(0,1fr); }
+  #legacy-root .panel.right { grid-column:1 / -1; position:static; max-height:none; }
+}
+@media (max-width:760px) {
+  #legacy-root .workspace { grid-template-columns:minmax(0,1fr); }
+  #legacy-root .panel.left, #legacy-root .panel.right { position:static; max-height:none; }
+}
