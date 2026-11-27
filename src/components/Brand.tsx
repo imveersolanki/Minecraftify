@@ -7,7 +7,14 @@ export function Brand() {
         className="react-brand-title"
         src="/minecraft-title.webp"
         alt="Minecraftify — by Dhairya and Veer"
+        onError={(event) => {
+          event.currentTarget.hidden = true;
+          event.currentTarget.nextElementSibling?.classList.add("is-visible");
+        }}
       />
+      <span className="react-brand-fallback" aria-hidden="true">
+        MINECRAFTIFY <small>BY DHAIRYA AND VEER</small>
+      </span>
     </a>
   );
 }
