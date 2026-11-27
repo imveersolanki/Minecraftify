@@ -1,0 +1,50 @@
+{
+  "name": "ore-ui-react",
+  "version": "1.0.0",
+  "description": "React and TypeScript component library implementing the Minecraft Bedrock Ore UI design system.",
+  "license": "MIT",
+  "keywords": [
+    "react",
+    "typescript",
+    "minecraft",
+    "bedrock",
+    "ore-ui",
+    "ui",
+    "design-system",
+    "components"
+  ],
+  "type": "module",
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "sideEffects": [
+    "**/*.css"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./styles.css": "./dist/styles.css"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc && cp src/styles.css dist/styles.css && cp src/tokens.css dist/tokens.css && mkdir -p dist/components/OreButton dist/components/OreSeamlessButton dist/components/OreMenuButton dist/components/OreNavbar dist/components/OreCheckbox dist/components/OreSwitch dist/components/OreRadio dist/components/OreProgressBar dist/components/OreTextbox dist/components/OreBanner dist/components/OreTag dist/components/OreLabeledDivider dist/components/OrePopup dist/components/OreDropdown dist/components/OreTabBar dist/components/OreSpinner dist/components/OreLoadingBar dist/components/OreSlider dist/components/OreSelectableButton dist/components/OreHorizontalNavbar dist/components/OreSelectableIconButton dist/components/OreMessage dist/components/OreToast dist/components/OreTooltip dist/components/OrePagination && cp src/components/OreButton/OreButton.css dist/components/OreButton/OreButton.css && cp src/components/OreSeamlessButton/OreSeamlessButton.css dist/components/OreSeamlessButton/OreSeamlessButton.css && cp src/components/OreMenuButton/OreMenuButton.css dist/components/OreMenuButton/OreMenuButton.css && cp src/components/OreNavbar/OreNavbar.css dist/components/OreNavbar/OreNavbar.css && cp src/components/OreCheckbox/OreCheckbox.css dist/components/OreCheckbox/OreCheckbox.css && cp src/components/OreSwitch/OreSwitch.css dist/components/OreSwitch/OreSwitch.css && cp src/components/OreRadio/OreRadio.css dist/components/OreRadio/OreRadio.css && cp src/components/OreProgressBar/OreProgressBar.css dist/components/OreProgressBar/OreProgressBar.css && cp src/components/OreTextbox/OreTextbox.css dist/components/OreTextbox/OreTextbox.css && cp src/components/OreBanner/OreBanner.css dist/components/OreBanner/OreBanner.css && cp src/components/OreTag/OreTag.css dist/components/OreTag/OreTag.css && cp src/components/OreLabeledDivider/OreLabeledDivider.css dist/components/OreLabeledDivider/OreLabeledDivider.css && cp src/components/OrePopup/OrePopup.css dist/components/OrePopup/OrePopup.css && cp src/components/OreDropdown/OreDropdown.css dist/components/OreDropdown/OreDropdown.css && cp src/components/OreTabBar/OreTabBar.css dist/components/OreTabBar/OreTabBar.css && cp src/components/OreSpinner/OreSpinner.css dist/components/OreSpinner/OreSpinner.css && cp src/components/OreLoadingBar/OreLoadingBar.css dist/components/OreLoadingBar/OreLoadingBar.css && cp src/components/OreSlider/OreSlider.css dist/components/OreSlider/OreSlider.css && cp src/components/OreSelectableButton/OreSelectableButton.css dist/components/OreSelectableButton/OreSelectableButton.css && cp src/components/OreHorizontalNavbar/OreHorizontalNavbar.css dist/components/OreHorizontalNavbar/OreHorizontalNavbar.css && cp src/components/OreSelectableIconButton/OreSelectableIconButton.css dist/components/OreSelectableIconButton/OreSelectableIconButton.css && cp src/components/OreMessage/OreMessage.css dist/components/OreMessage/OreMessage.css && cp src/components/OreToast/OreToast.css dist/components/OreToast/OreToast.css && cp src/components/OreTooltip/OreTooltip.css dist/components/OreTooltip/OreTooltip.css && cp src/components/OrePagination/OrePagination.css dist/components/OrePagination/OrePagination.css",
+    "typecheck": "tsc --noEmit"
+  },
+  "peerDependencies": {
+    "react": "^18.0.0 || ^19.0.0",
+    "react-dom": "^18.0.0 || ^19.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "typescript": "^5.7.2"
+  }
+}
